@@ -36,3 +36,13 @@
     transform: rotate(360deg);
   }
 }
+
+@keyframes wave {
+  0% { transform: scaleX(1); }
+  100% { transform: scaleX(1.05) translateX(10px); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
